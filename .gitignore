@@ -1,0 +1,7 @@
+# StatNusa — artefak lokal yang tidak ikut ke repo
+out/
+node_modules/
+.DS_Store
+*.log
+# catatan build lokal, bukan bagian situs
+SUBMISSION.md
